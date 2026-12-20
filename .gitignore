@@ -1,0 +1,13 @@
+# User settings (created next to the script at runtime)
+settings.json
+
+# Local backups
+Arch/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
